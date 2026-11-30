@@ -13,11 +13,23 @@
       "pre_avisado": false,
       "slug": "baralho-de-batalha-deluxe-pokemon-ninetales-ex-028d927000000sd"
     },
+    "2268": {
+      "disponivel": false,
+      "nome": "Blister Triplo Pokémon TCG Horsea Escarlate E Violeta 7 Coroa Estelar",
+      "pre_avisado": false,
+      "slug": "triple-pack-pokemon-horsea-escarlate-e-violeta-7-coroa-estelar"
+    },
     "2352": {
-      "disponivel": true,
+      "disponivel": false,
       "nome": "Deck Batalha de Liga Pokémon Dragapult ex",
       "pre_avisado": false,
       "slug": "deck-lbd-dragapult"
+    },
+    "2354": {
+      "disponivel": false,
+      "nome": "Kit Desafio Estratégico Pokémon Escarlate E Violeta 9 Amigos De Jornada",
+      "pre_avisado": false,
+      "slug": "kit-desafio-estrategico-pokemon-escarlate-e-violeta-9-amigos-de-jornada"
     },
     "2395": {
       "disponivel": false,
@@ -30,6 +42,24 @@
       "nome": "Blister Triplo Pokémon  TCG Mega Evolução1 Drifloon",
       "pre_avisado": false,
       "slug": "blister-triplo-pokemon-me01-estampa-1-028d102300000pb"
+    },
+    "2556": {
+      "disponivel": false,
+      "nome": "Blister Triplo Pokémon Cottonee ME02 fogo Fantasmagórico",
+      "pre_avisado": false,
+      "slug": "blister-triplo-cottonee-me02-fogo-fantasmagorico"
+    },
+    "2563": {
+      "disponivel": false,
+      "nome": "Box Pokémon Mega Lucario EX Mega Evolução",
+      "pre_avisado": false,
+      "slug": "box-pokemon-mega-lucario-ex"
+    },
+    "2566": {
+      "disponivel": false,
+      "nome": "Box Pokémon Mega Venusaur Ex",
+      "pre_avisado": false,
+      "slug": "box-pokemon-mega-venusaur-ex"
     },
     "2621": {
       "disponivel": false,
