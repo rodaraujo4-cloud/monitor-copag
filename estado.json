@@ -43,6 +43,12 @@
       "pre_avisado": false,
       "slug": "blister-triplo-pokemon-me01-estampa-1-028d102300000pb"
     },
+    "2550": {
+      "disponivel": true,
+      "nome": "Ferramenta De Treinador Pokémon Fezandipiti Ex",
+      "pre_avisado": false,
+      "slug": "-028d103900000bx"
+    },
     "2556": {
       "disponivel": false,
       "nome": "Blister Triplo Pokémon Cottonee ME02 fogo Fantasmagórico",
@@ -245,6 +251,7 @@
   "https://www.b2b.copagloja.com.br/deck-de-batalha-pokemon-melmetal-ex/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/treinador-avancado-pokemon-30-anos/p": "PAGINA_VOLTOU",
   "sitemap": [
+    "-028d103900000bx",
     "0100277000000kt",
     "0100278000000kt",
     "0100281000000kt",
@@ -339,6 +346,8 @@
     "box-pokemon-colecao-parceiro-inicial--serie-2",
     "box-pokemon-infernape-v",
     "box-pokemon-mega-charizard-y",
+    "box-pokemon-mega-forcas-mega-darkrai-ex",
+    "box-pokemon-mega-forcas-mega-dragonite-ex",
     "box-pokemon-mega-forcas-mega-zeraora-ex",
     "caixa-duzia-baralho-157",
     "camiseta-huge-approve-x-copag-naipes",
