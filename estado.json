@@ -55,6 +55,12 @@
       "pre_avisado": false,
       "slug": "blister-triplo-cottonee-me02-fogo-fantasmagorico"
     },
+    "2557": {
+      "disponivel": true,
+      "nome": "Blister Triplo Pokémon Whimsicott ME02 fogo Fantasmagórico",
+      "pre_avisado": false,
+      "slug": "blister-triplo-whimsicott-me02-fogo-fantasmagorico"
+    },
     "2563": {
       "disponivel": true,
       "nome": "Box Pokémon Mega Lucario EX Mega Evolução",
@@ -180,6 +186,12 @@
       "nome": "Pokémon Celebração de 30 anos – Baralho de Batalha Umbreon EX",
       "pre_avisado": false,
       "slug": "pokemon-celebracao-de-30-anos-baralho-de-batalha-umbreon-ex"
+    },
+    "2719": {
+      "disponivel": true,
+      "nome": "Coleção Pokémon Construtor de Baralho",
+      "pre_avisado": false,
+      "slug": "colecao-pokemon-construtor-de-baralho"
     },
     "2721": {
       "disponivel": true,
