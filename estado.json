@@ -248,7 +248,7 @@
       "slug": "pokemon-colecao-celebracao-de-30-anos-upc-caixa-com-2un"
     },
     "2745": {
-      "disponivel": true,
+      "disponivel": false,
       "nome": "Box Pokémon Coleção de Torneios Mega Rayquaza Ex (Caixa com 6 UN)",
       "pre_avisado": false,
       "slug": "box-pokemon-colecao-de-torneios-mega-rayquaza-ex-caixa-com-6-un"
@@ -292,7 +292,9 @@
     "pokemon-celebracao-de-30-anos-minilata-toxtricity",
     "pokemon-celebracao-de-30-anos-minilata-umbreon",
     "pokemon-celebracao-de-30-anos-–-minilata-mewtwo",
-    "pokemon-celebracao-de-30-anos-–-minilata-zapdos"
+    "pokemon-celebracao-de-30-anos-–-minilata-zapdos",
+    "pokemon-celebracao-de-30-anos-%E2%80%93-minilata-mewtwo",
+    "pokemon-celebracao-de-30-anos-%E2%80%93-minilata-zapdos"
   ],
   "https://www.b2b.copagloja.com.br/blister-duplo-com-moeda/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/blister-quadruplo-pokemon-me04-caos-ascendente/p": "PAGINA_VOLTOU",
@@ -311,6 +313,8 @@
   "https://www.b2b.copagloja.com.br/deck-de-batalha-pokemon-deluxe-miraidon/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/deck-de-batalha-pokemon-houndoom-ex/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/deck-de-batalha-pokemon-melmetal-ex/p": "AUSENTE",
+  "https://www.b2b.copagloja.com.br/pokemon-celebracao-de-30-anos-%E2%80%93-minilata-mewtwo/p": "PAGINA_VOLTOU",
+  "https://www.b2b.copagloja.com.br/pokemon-celebracao-de-30-anos-%E2%80%93-minilata-zapdos/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/pokemon-celebracao-de-30-anos-minilata-espeon/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/pokemon-celebracao-de-30-anos-minilata-greninja/p": "PAGINA_VOLTOU",
   "https://www.b2b.copagloja.com.br/pokemon-celebracao-de-30-anos-minilata-lapras/p": "PAGINA_VOLTOU",
@@ -343,6 +347,7 @@
     "baralho-1546-neoteric-azul",
     "baralho-1546-neoteric-rosa",
     "baralho-157-azul",
+    "baralho-157-azul-naipe-convencional-copag-55-cartas",
     "baralho-157-vermelho",
     "baralho-batman-85-anos-edicao-limitada-0100771000bnc00",
     "baralho-bicycle-ac-dc",
@@ -365,6 +370,7 @@
     "baralho-class-1546-elite-preto-e-dourado-estojo-duplo-100-plastico-naipe-grande",
     "baralho-class-1546-estojo-duplo-100--plastico-naipe-grande",
     "baralho-class-legacy-estojo-duplo-100--plastico-naipe-grande",
+    "baralho-class-modern-copag-estojo-duplo-110-cartas",
     "baralho-class-modern-estojo-duplo-100--plastico-naipe-grande",
     "baralho-de-batalha-deluxe-pokemon-ninetales-ex-028d927000000sd",
     "baralho-dunga-azul-naipe-convencional",
@@ -547,6 +553,8 @@
     "lorcana-booster-cx-com-24un--set-13-attack-of-the-vine",
     "marvel-comic-hunters",
     "mickey-corrida-magica-copag",
+    "pokemon-celebracao-de-30-anos-%E2%80%93-minilata-mewtwo",
+    "pokemon-celebracao-de-30-anos-%E2%80%93-minilata-zapdos",
     "pokemon-celebracao-de-30-anos-baralho-de-batalha-espeon-ex",
     "pokemon-celebracao-de-30-anos-baralho-de-batalha-umbreon-ex",
     "pokemon-celebracao-de-30-anos-minilata-espeon",
